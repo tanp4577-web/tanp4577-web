@@ -1,60 +1,113 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=220&section=header&text=Tanmay%20Pondhe&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Tanmay Pondhe" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Tanmay%20Pondhe&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%40%20VIT%20Vellore%20%C2%B7%20AI%20Agents%20%26%20Web&descAlignY=60&descSize=18" alt="Tanmay Pondhe" />
 
 <a href="https://github.com/tanp4577-web">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=900&color=7C5CFF&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I+am+Tanmay;Building+PlacementPrep+for+VIT+students;Making+refactors+safe+with+Refactor+Guard;AI+and+ML+Developer+Intern+at+Forke" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=900&color=7C5CFF&center=true&vCenter=true&width=640&height=45&lines=AI%2FML+Developer+Intern+%40+Forke;Building+RAG+pipelines+for+docs+chatbots;Shipping+PlacementPrep+for+VIT+students;Making+refactors+safe+with+Refactor+Guard" alt="Typing intro" />
 </a>
 
-<br/>
-
 <a href="mailto:tanmaypondhe7777@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/tanp4577-web"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://aiplacement-tracker.vercel.app"><img src="https://img.shields.io/badge/PlacementPrep-4318FF?style=for-the-badge&logo=vercel&logoColor=white" alt="PlacementPrep" /></a>
+<a href="https://aiplacement-tracker.vercel.app"><img src="https://img.shields.io/badge/Live%20Project-4318FF?style=for-the-badge&logo=vercel&logoColor=white" alt="PlacementPrep live" /></a>
 <a href="https://forke.space"><img src="https://img.shields.io/badge/Forke-FF4D9D?style=for-the-badge" alt="Forke" /></a>
-<img src="https://komarev.com/ghpvc/?username=tanp4577-web&label=Profile+views&color=7C5CFF&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=tanp4577-web&label=Views&color=7C5CFF&style=for-the-badge" alt="Profile views" />
 
-<br/><br/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:22D3EE,100:4318FF&height=70&text=Tech%20Stack&fontSize=28&fontColor=ffffff&animation=fadeIn" alt="Tech Stack" />
+---
 
-<br/><br/>
+### About me
+
+- 🎓 Integrated M.Tech Software Engineering student at **VIT Vellore** (2024 – present)
+- 🤖 **AI/ML Developer Intern at Forke**: building a docs assistant on a RAG pipeline (chunking, metadata, validation, doc sync)
+- 🌐 I build full-stack web apps that solve real campus problems and keep them free of fake data
+- 🎨 Design Head & Organizer, **Yuva Marathi Club**, VIT Vellore
+- 🌱 Currently learning: **Rust**, cloud infrastructure and developer tooling
+- 🗣️ English · Marathi · Hindi
+
+---
+
+### Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 [PlacementPrep](https://github.com/tanp4577-web/AiplacementTracker)
+Campus placement portal for VIT students: resume analyzer, aptitude quizzes, coding practice, skill-gap analysis and a **Hiring Hub** pulling live jobs and internships (Adzuna, RemoteOK, Remotive, Jobicy).
+
+`JavaScript` `Node.js` `Gemini API` `Vercel` `GitHub Actions`
+
+[**Live demo →**](https://aiplacement-tracker.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛡️ [Refactor Guard](https://github.com/tanp4577-web/refactorgaurd_SYNTAXPLUSE)
+Python CLI built for the **Samsung PRISM** hackathon (theme: Agentic Code Intelligence). Uses Tree-sitter code analysis to check that refactors don't silently break behaviour.
+
+`Python` `Tree-sitter` `LLM agents` `CLI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🍎 [FreshCheck](https://github.com/tanp4577-web/foodresearchpaper)
+Image classifier that predicts food freshness, written up as an implementation research paper with Dr Vipin Kumar Singh (VIT).
+
+`Python` `Deep learning` `Computer vision`
+
+</td>
+<td width="50%" valign="top">
+
+#### 📚 RAG docs assistant · Forke
+Dataset pipeline for a documentation chatbot: token-based chunking with overlap, markdown-aware parsing, heading breadcrumbs, hash-based doc syncing, answers that link back to the source page.
+
+`Python` `RAG` `Embeddings` `MCP`
+
+</td>
+</tr>
+</table>
+
+---
+
+### Tech stack
+
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,html,css,nodejs,git,github,githubactions,vercel&perline=12" alt="Tech stack icons" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
-<img src="https://img.shields.io/badge/RAG-7C5CFF?style=for-the-badge" alt="RAG" />
-<img src="https://img.shields.io/badge/MCP-FF4D9D?style=for-the-badge" alt="MCP" />
-<img src="https://img.shields.io/badge/Tree--sitter-22D3EE?style=for-the-badge" alt="Tree-sitter" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF4D9D,100:7C5CFF&height=70&text=GitHub%20Stats&fontSize=28&fontColor=ffffff&animation=fadeIn" alt="GitHub Stats" />
-
-<br/><br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tanp4577-web&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7C5CFF&icon_color=22D3EE&text_color=c9d1d9" alt="GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com/?user=tanp4577-web&theme=dark&hide_border=true&ring=7C5CFF&fire=FF4D9D" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:4318FF,100:FF4D9D&height=70&text=Recent%20Activity&fontSize=28&fontColor=ffffff&animation=fadeIn" alt="Recent Activity" />
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/RAG-7C5CFF?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/MCP-FF4D9D?style=flat-square" alt="MCP" />
+<img src="https://img.shields.io/badge/Tree--sitter-22D3EE?style=flat-square" alt="Tree-sitter" />
+<img src="https://img.shields.io/badge/Agentic%20workflows-4318FF?style=flat-square" alt="Agentic workflows" />
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
 
 </div>
 
-<!--START_SECTION:activity-->
-1. ❗ Opened issue [#31](https://github.com/tanp4577-web/AiplacementTracker/issues/31) in [tanp4577-web/AiplacementTracker](https://github.com/tanp4577-web/AiplacementTracker)
-<!--END_SECTION:activity-->
+---
+
+### GitHub stats
 
 <div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tanp4577-web&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=7C5CFF&icon_color=22D3EE&text_color=c9d1d9" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com/?user=tanp4577-web&theme=dark&hide_border=true&background=0d1117&ring=7C5CFF&fire=FF4D9D&currStreakLabel=7C5CFF" alt="GitHub streak" />
+
+</div>
+
+<details>
+<summary><b>Recent activity</b></summary>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+</details>
+
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C5CFF,100:22D3EE&height=70&text=Contribution%20Snake&fontSize=28&fontColor=ffffff&animation=fadeIn" alt="Contribution Snake" />
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanp4577-web/tanp4577-web/output/snake-dark.svg" />
@@ -62,6 +115,4 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/tanp4577-web/tanp4577-web/output/snake.svg" />
 </picture>
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" alt="" width="100%" />
