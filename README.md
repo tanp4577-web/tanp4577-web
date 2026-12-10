@@ -29,4 +29,5 @@ Reach me at tanmaypondhe7777@gmail.com
 ### Recently
 
 <!--START_SECTION:activity-->
+1. ❗ Opened issue [#31](https://github.com/tanp4577-web/AiplacementTracker/issues/31) in [tanp4577-web/AiplacementTracker](https://github.com/tanp4577-web/AiplacementTracker)
 <!--END_SECTION:activity-->
