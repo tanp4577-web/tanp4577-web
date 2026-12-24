@@ -29,5 +29,5 @@ Reach me at tanmaypondhe7777@gmail.com
 ### Recently
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#722](https://github.com/aaravbangsmetal/daVinci/pull/722) in [aaravbangsmetal/daVinci](https://github.com/aaravbangsmetal/daVinci)
+1. 💪 Opened PR [#872](https://github.com/aaravbangsmetal/daVinci/pull/872) in [aaravbangsmetal/daVinci](https://github.com/aaravbangsmetal/daVinci)
 <!--END_SECTION:activity-->
